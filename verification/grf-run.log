@@ -1,0 +1,16 @@
+plan [2026-11-27 18:20:13] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/grf/plan.console'.
+[2026-11-27 18:20:13] Native plan prepared.
+[2026-11-27 18:20:13] Console log file closed.
+
+native [2026-11-27 18:20:13] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/grf/native.console'.
+[2026-11-27 18:20:13] Native landscape exported.
+[2026-11-27 18:20:13] Console log file closed.
+
+combine [2026-11-27 18:20:13] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/grf/combine.console'.
+[2026-11-27 18:20:13] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:20:13] Console log file closed.
+
+reload [2026-11-27 18:20:13] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/grf/reload.console'.
+[2026-11-27 18:20:13] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:20:13] Console log file closed.
+

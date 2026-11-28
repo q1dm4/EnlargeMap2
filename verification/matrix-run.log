@@ -1,0 +1,225 @@
+plan [2026-11-27 18:34:16] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/plan.console'.
+[2026-11-27 18:34:16] Native plan prepared.
+[2026-11-27 18:34:16] Console log file closed.
+
+native [2026-11-27 18:34:16] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/native.console'.
+[2026-11-27 18:34:16] Native landscape exported.
+[2026-11-27 18:34:16] Console log file closed.
+
+upper-left-native [2026-11-27 18:34:16] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-left-native.console'.
+[2026-11-27 18:34:16] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:16] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:16] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:16] Console log file closed.
+
+upper-left-native-reload [2026-11-27 18:34:16] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-left-native-reload.console'.
+[2026-11-27 18:34:16] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:16] Console log file closed.
+
+upper-left-dry [2026-11-27 18:34:17] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-left-dry.console'.
+[2026-11-27 18:34:17] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:17] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Console log file closed.
+
+upper-left-dry-reload [2026-11-27 18:34:17] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-left-dry-reload.console'.
+[2026-11-27 18:34:17] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Console log file closed.
+
+upper-left-flat [2026-11-27 18:34:17] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-left-flat.console'.
+[2026-11-27 18:34:17] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:17] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Console log file closed.
+
+upper-left-flat-reload [2026-11-27 18:34:17] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-left-flat-reload.console'.
+[2026-11-27 18:34:17] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Console log file closed.
+
+upper-left-no-trees [2026-11-27 18:34:17] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-left-no-trees.console'.
+[2026-11-27 18:34:17] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:17] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Console log file closed.
+
+upper-left-no-trees-reload [2026-11-27 18:34:17] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-left-no-trees-reload.console'.
+[2026-11-27 18:34:17] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Console log file closed.
+
+upper-left-dry-flat-no-trees [2026-11-27 18:34:17] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-left-dry-flat-no-trees.console'.
+[2026-11-27 18:34:17] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:17] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Console log file closed.
+
+upper-left-dry-flat-no-trees-reload [2026-11-27 18:34:17] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-left-dry-flat-no-trees-reload.console'.
+[2026-11-27 18:34:17] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Console log file closed.
+
+upper-left-populate [2026-11-27 18:34:17] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-left-populate.console'.
+[2026-11-27 18:34:17] Created 3/3 towns and 0/2 industries. Original 128x128 tiles unchanged. Separate populated save written. Population targets: 3/3 created towns matched (15% or 150 residents tolerance); target mean 48, actual mean 69.
+[2026-11-27 18:34:17] Console log file closed.
+
+upper-right-native [2026-11-27 18:34:17] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-right-native.console'.
+[2026-11-27 18:34:17] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:17] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:17] Console log file closed.
+
+upper-right-native-reload [2026-11-27 18:34:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-right-native-reload.console'.
+[2026-11-27 18:34:18] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Console log file closed.
+
+upper-right-dry [2026-11-27 18:34:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-right-dry.console'.
+[2026-11-27 18:34:18] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:18] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Console log file closed.
+
+upper-right-dry-reload [2026-11-27 18:34:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-right-dry-reload.console'.
+[2026-11-27 18:34:18] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Console log file closed.
+
+upper-right-flat [2026-11-27 18:34:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-right-flat.console'.
+[2026-11-27 18:34:18] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:18] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Console log file closed.
+
+upper-right-flat-reload [2026-11-27 18:34:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-right-flat-reload.console'.
+[2026-11-27 18:34:18] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Console log file closed.
+
+upper-right-no-trees [2026-11-27 18:34:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-right-no-trees.console'.
+[2026-11-27 18:34:18] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:18] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Console log file closed.
+
+upper-right-no-trees-reload [2026-11-27 18:34:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-right-no-trees-reload.console'.
+[2026-11-27 18:34:18] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Console log file closed.
+
+upper-right-dry-flat-no-trees [2026-11-27 18:34:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-right-dry-flat-no-trees.console'.
+[2026-11-27 18:34:18] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:18] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Console log file closed.
+
+upper-right-dry-flat-no-trees-reload [2026-11-27 18:34:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-right-dry-flat-no-trees-reload.console'.
+[2026-11-27 18:34:18] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Console log file closed.
+
+upper-right-populate [2026-11-27 18:34:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/upper-right-populate.console'.
+[2026-11-27 18:34:18] Created 3/3 towns and 0/2 industries. Original 128x128 tiles unchanged. Separate populated save written. Population targets: 3/3 created towns matched (15% or 150 residents tolerance); target mean 48, actual mean 92.
+[2026-11-27 18:34:18] Console log file closed.
+
+lower-left-native [2026-11-27 18:34:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-left-native.console'.
+[2026-11-27 18:34:18] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:18] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:18] Console log file closed.
+
+lower-left-native-reload [2026-11-27 18:34:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-left-native-reload.console'.
+[2026-11-27 18:34:19] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Console log file closed.
+
+lower-left-dry [2026-11-27 18:34:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-left-dry.console'.
+[2026-11-27 18:34:19] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:19] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Console log file closed.
+
+lower-left-dry-reload [2026-11-27 18:34:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-left-dry-reload.console'.
+[2026-11-27 18:34:19] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Console log file closed.
+
+lower-left-flat [2026-11-27 18:34:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-left-flat.console'.
+[2026-11-27 18:34:19] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:19] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Console log file closed.
+
+lower-left-flat-reload [2026-11-27 18:34:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-left-flat-reload.console'.
+[2026-11-27 18:34:19] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Console log file closed.
+
+lower-left-no-trees [2026-11-27 18:34:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-left-no-trees.console'.
+[2026-11-27 18:34:19] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:19] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Console log file closed.
+
+lower-left-no-trees-reload [2026-11-27 18:34:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-left-no-trees-reload.console'.
+[2026-11-27 18:34:19] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Console log file closed.
+
+lower-left-dry-flat-no-trees [2026-11-27 18:34:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-left-dry-flat-no-trees.console'.
+[2026-11-27 18:34:19] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:19] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Console log file closed.
+
+lower-left-dry-flat-no-trees-reload [2026-11-27 18:34:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-left-dry-flat-no-trees-reload.console'.
+[2026-11-27 18:34:19] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Console log file closed.
+
+lower-left-populate [2026-11-27 18:34:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-left-populate.console'.
+[2026-11-27 18:34:19] Created 3/3 towns and 0/2 industries. Original 128x128 tiles unchanged. Separate populated save written. Population targets: 3/3 created towns matched (15% or 150 residents tolerance); target mean 48, actual mean 69.
+[2026-11-27 18:34:19] Console log file closed.
+
+lower-right-native [2026-11-27 18:34:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-right-native.console'.
+[2026-11-27 18:34:19] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:19] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:19] Console log file closed.
+
+lower-right-native-reload [2026-11-27 18:34:20] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-right-native-reload.console'.
+[2026-11-27 18:34:20] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Console log file closed.
+
+lower-right-dry [2026-11-27 18:34:20] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-right-dry.console'.
+[2026-11-27 18:34:20] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:20] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Console log file closed.
+
+lower-right-dry-reload [2026-11-27 18:34:20] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-right-dry-reload.console'.
+[2026-11-27 18:34:20] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Console log file closed.
+
+lower-right-flat [2026-11-27 18:34:20] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-right-flat.console'.
+[2026-11-27 18:34:20] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:20] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Console log file closed.
+
+lower-right-flat-reload [2026-11-27 18:34:20] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-right-flat-reload.console'.
+[2026-11-27 18:34:20] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Console log file closed.
+
+lower-right-no-trees [2026-11-27 18:34:20] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-right-no-trees.console'.
+[2026-11-27 18:34:20] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:20] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Console log file closed.
+
+lower-right-no-trees-reload [2026-11-27 18:34:20] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-right-no-trees-reload.console'.
+[2026-11-27 18:34:20] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Console log file closed.
+
+lower-right-dry-flat-no-trees [2026-11-27 18:34:20] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-right-dry-flat-no-trees.console'.
+[2026-11-27 18:34:20] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:20] Map 128x128; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:20] Console log file closed.
+
+lower-right-dry-flat-no-trees-reload [2026-11-27 18:34:21] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-right-dry-flat-no-trees-reload.console'.
+[2026-11-27 18:34:21] Map 256x256; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:21] Console log file closed.
+
+lower-right-populate [2026-11-27 18:34:21] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/matrix/lower-right-populate.console'.
+[2026-11-27 18:34:21] Created 3/3 towns and 0/2 industries. Original 128x128 tiles unchanged. Separate populated save written. Population targets: 3/3 created towns matched (15% or 150 residents tolerance); target mean 48, actual mean 62.
+[2026-11-27 18:34:21] Console log file closed.
+
+ALL 24 NATIVE COMPOSITION CASES PASSED

@@ -1,0 +1,23 @@
+mixed-mature [2026-11-27 18:17:19] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/game/mixed-mature.console'.
+[2026-11-27 18:17:21] Town maturity target reached.
+[2026-11-27 18:17:21] Saving map...
+[2026-11-27 18:17:21] Map successfully saved to 'mixed-source.sav'.
+[2026-11-27 18:17:21] Console log file closed.
+
+mixed-plan [2026-11-27 18:17:21] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/game/mixed-plan.console'.
+[2026-11-27 18:17:21] Native plan prepared.
+[2026-11-27 18:17:21] Console log file closed.
+
+mixed-donor [2026-11-27 18:17:21] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/game/mixed-donor.console'.
+[2026-11-27 18:17:21] Native landscape exported.
+[2026-11-27 18:17:21] Console log file closed.
+
+mixed-combine [2026-11-27 18:17:22] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/game/mixed-combine.console'.
+[2026-11-27 18:17:22] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:17:22] Console log file closed.
+
+mixed-populate [2026-11-27 18:17:22] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/game/mixed-populate.console'.
+[2026-11-27 18:17:23] Created 4/4 towns and 0/2 industries. Original 512x512 tiles unchanged. Separate populated save written. Population targets: 4/4 created towns matched (15% or 150 residents tolerance); target mean 22522, actual mean 21595.
+[2026-11-27 18:17:23] Console log file closed.
+
+MIXED 15K/30K TOWN POPULATIONS PASSED [('4', '15006', '15018', 'false', 'true'), ('5', '15021', '15098', 'false', 'true'), ('6', '30017', '26213', 'false', 'true'), ('7', '30044', '30054', 'false', 'true')]

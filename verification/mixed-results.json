@@ -1,0 +1,76 @@
+{
+  "source_populations": [
+    15021,
+    30044,
+    15006,
+    30017
+  ],
+  "new_towns": [
+    {
+      "id": 4,
+      "target": 15006,
+      "actual": 15018
+    },
+    {
+      "id": 5,
+      "target": 15021,
+      "actual": 15098
+    },
+    {
+      "id": 6,
+      "target": 30017,
+      "actual": 26213
+    },
+    {
+      "id": 7,
+      "target": 30044,
+      "actual": 30054
+    }
+  ],
+  "passed": true,
+  "official_jgrpp_load_and_save": true,
+  "source_populations_preserved": true,
+  "new_populations_persisted": true,
+  "stock_towns": [
+    {
+      "city": false,
+      "id": 0,
+      "population": 15021
+    },
+    {
+      "city": false,
+      "id": 1,
+      "population": 30044
+    },
+    {
+      "city": false,
+      "id": 2,
+      "population": 15006
+    },
+    {
+      "city": false,
+      "id": 3,
+      "population": 30017
+    },
+    {
+      "city": false,
+      "id": 4,
+      "population": 15018
+    },
+    {
+      "city": false,
+      "id": 5,
+      "population": 15098
+    },
+    {
+      "city": false,
+      "id": 6,
+      "population": 26213
+    },
+    {
+      "city": false,
+      "id": 7,
+      "population": 30054
+    }
+  ]
+}

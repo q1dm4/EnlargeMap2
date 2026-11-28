@@ -1,0 +1,9 @@
+final-combine [2026-11-27 18:34:28] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/large/final-combine.console'.
+[2026-11-27 18:34:50] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:34:50] Console log file closed.
+
+final-reload [2026-11-27 18:34:52] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/large/final-reload.console'.
+[2026-11-27 18:34:52] Map 8192x8192; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:34:52] Console log file closed.
+
+FINAL 8192 OFFICIAL LOAD SAVE PASSED

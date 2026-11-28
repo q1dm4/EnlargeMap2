@@ -1,0 +1,26 @@
+[
+  {
+    "corner": "upper-left",
+    "native_iterations": 16384,
+    "original_rail_and_stations_unflooded": true,
+    "passed": true
+  },
+  {
+    "corner": "upper-right",
+    "native_iterations": 16384,
+    "original_rail_and_stations_unflooded": true,
+    "passed": true
+  },
+  {
+    "corner": "lower-left",
+    "native_iterations": 16384,
+    "original_rail_and_stations_unflooded": true,
+    "passed": true
+  },
+  {
+    "corner": "lower-right",
+    "native_iterations": 16384,
+    "original_rail_and_stations_unflooded": true,
+    "passed": true
+  }
+]

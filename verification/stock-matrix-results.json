@@ -1,0 +1,18 @@
+[
+  {
+    "corner": "upper-left",
+    "official_jgrpp_073_load_and_save": true
+  },
+  {
+    "corner": "upper-right",
+    "official_jgrpp_073_load_and_save": true
+  },
+  {
+    "corner": "lower-left",
+    "official_jgrpp_073_load_and_save": true
+  },
+  {
+    "corner": "lower-right",
+    "official_jgrpp_073_load_and_save": true
+  }
+]

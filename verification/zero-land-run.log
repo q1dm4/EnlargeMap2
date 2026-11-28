@@ -1,0 +1,20 @@
+upper-left [2026-11-27 18:30:13] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/zero-land/upper-left.console'.
+[2026-11-27 18:30:13] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:30:13] Console log file closed.
+
+upper-left zero-height flood protection passed
+upper-right [2026-11-27 18:30:13] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/zero-land/upper-right.console'.
+[2026-11-27 18:30:13] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:30:13] Console log file closed.
+
+upper-right zero-height flood protection passed
+lower-left [2026-11-27 18:30:13] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/zero-land/lower-left.console'.
+[2026-11-27 18:30:13] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:30:13] Console log file closed.
+
+lower-left zero-height flood protection passed
+lower-right [2026-11-27 18:30:13] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/zero-land/lower-right.console'.
+[2026-11-27 18:30:13] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:30:13] Console log file closed.
+
+lower-right zero-height flood protection passed

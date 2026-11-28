@@ -1,0 +1,182 @@
+[
+  {
+    "corner": "upper-left",
+    "options": "",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 30115,
+    "reload_passed": true
+  },
+  {
+    "corner": "upper-left",
+    "options": "dry",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "upper-left",
+    "options": "flat",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "upper-left",
+    "options": "no-trees",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "upper-left",
+    "options": "dry flat no-trees",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "case": "population-upper-left",
+    "original_preserved": true,
+    "report": "[2026-11-27 18:34:17] Created 3/3 towns and 0/2 industries. Original 128x128 tiles unchanged. Separate populated save written. Population targets: 3/3 created towns matched (15% or 150 residents tolerance); target mean 48, actual mean 69."
+  },
+  {
+    "corner": "upper-right",
+    "options": "",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 30115,
+    "reload_passed": true
+  },
+  {
+    "corner": "upper-right",
+    "options": "dry",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "upper-right",
+    "options": "flat",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "upper-right",
+    "options": "no-trees",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "upper-right",
+    "options": "dry flat no-trees",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "case": "population-upper-right",
+    "original_preserved": true,
+    "report": "[2026-11-27 18:34:18] Created 3/3 towns and 0/2 industries. Original 128x128 tiles unchanged. Separate populated save written. Population targets: 3/3 created towns matched (15% or 150 residents tolerance); target mean 48, actual mean 92."
+  },
+  {
+    "corner": "lower-left",
+    "options": "",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 30115,
+    "reload_passed": true
+  },
+  {
+    "corner": "lower-left",
+    "options": "dry",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "lower-left",
+    "options": "flat",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "lower-left",
+    "options": "no-trees",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "lower-left",
+    "options": "dry flat no-trees",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "case": "population-lower-left",
+    "original_preserved": true,
+    "report": "[2026-11-27 18:34:19] Created 3/3 towns and 0/2 industries. Original 128x128 tiles unchanged. Separate populated save written. Population targets: 3/3 created towns matched (15% or 150 residents tolerance); target mean 48, actual mean 69."
+  },
+  {
+    "corner": "lower-right",
+    "options": "",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 30115,
+    "reload_passed": true
+  },
+  {
+    "corner": "lower-right",
+    "options": "dry",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "lower-right",
+    "options": "flat",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "lower-right",
+    "options": "no-trees",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "corner": "lower-right",
+    "options": "dry flat no-trees",
+    "original_preserved": true,
+    "slopes_valid": true,
+    "native_exact_far_tiles": 0,
+    "reload_passed": true
+  },
+  {
+    "case": "population-lower-right",
+    "original_preserved": true,
+    "report": "[2026-11-27 18:34:21] Created 3/3 towns and 0/2 industries. Original 128x128 tiles unchanged. Separate populated save written. Population targets: 3/3 created towns matched (15% or 150 residents tolerance); target mean 48, actual mean 62."
+  }
+]

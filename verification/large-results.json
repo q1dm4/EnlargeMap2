@@ -1,0 +1,12 @@
+{
+  "size": [
+    8192,
+    8192
+  ],
+  "corner": "lower-right",
+  "native_generation_composition_reload": true,
+  "seconds": 71.33820601499997,
+  "passed": true,
+  "final_boundary_version_passed": true,
+  "official_jgrpp_load_and_save": true
+}

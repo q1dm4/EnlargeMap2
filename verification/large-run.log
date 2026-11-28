@@ -1,0 +1,29 @@
+plan [2026-11-27 18:11:40] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/large/plan.console'.
+[2026-11-27 18:11:40] Native plan prepared.
+[2026-11-27 18:11:40] Console log file closed.
+[2026-11-27 18:16:14] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/large/plan.console'.
+[2026-11-27 18:16:14] Native plan prepared.
+[2026-11-27 18:16:14] Console log file closed.
+
+native [2026-11-27 18:12:17] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/large/native.console'.
+[2026-11-27 18:12:17] Native landscape exported.
+[2026-11-27 18:12:17] Console log file closed.
+[2026-11-27 18:16:58] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/large/native.console'.
+[2026-11-27 18:16:58] Native landscape exported.
+[2026-11-27 18:16:58] Console log file closed.
+
+combine [2026-11-27 18:12:18] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/large/combine.console'.
+[2026-11-27 18:12:43] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:12:43] Console log file closed.
+[2026-11-27 18:16:58] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/large/combine.console'.
+[2026-11-27 18:17:23] Expanded copy exported. Native landscape combined with original save.
+[2026-11-27 18:17:23] Console log file closed.
+
+reload [2026-11-27 18:12:45] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/large/reload.console'.
+[2026-11-27 18:12:45] Map 8192x8192; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:12:45] Console log file closed.
+[2026-11-27 18:17:25] Console log output started to '/workspace/scratch/dcc69a624e26/native-06-tests/large/reload.console'.
+[2026-11-27 18:17:25] Map 8192x8192; companies 1; towns 1; industries 0; stations 2; vehicles 4; order lists 1; cargo packets 0; stored cargo 0; total packet cargo 0; coordinate fingerprint e3a9f89837a47a0f
+[2026-11-27 18:17:25] Console log file closed.
+
+8192 NATIVE GENERATION AND COMPOSITION PASSED
