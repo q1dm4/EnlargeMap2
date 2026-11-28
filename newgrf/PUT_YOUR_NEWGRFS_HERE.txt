@@ -1,0 +1,1 @@
+Place the exact NewGRFs required by your save here, or keep them in your normal OpenTTD personal folders.
